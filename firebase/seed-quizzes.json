@@ -1,0 +1,37 @@
+[
+  {
+    "id": "q1",
+    "videoId": "v1",
+    "title": "Rocket Science Quiz",
+    "pointsReward": 50,
+    "questions": [
+      {
+        "id": "q1-1",
+        "question": "What fuel do most modern rockets use?",
+        "options": ["Diesel", "Liquid Hydrogen", "Petrol", "Solar Power"],
+        "correctIndex": 1,
+        "illustration": "https://images.unsplash.com/photo-1517976487492-5750f3195933?w=600"
+      },
+      {
+        "id": "q1-2",
+        "question": "What pushes a rocket upward?",
+        "options": ["Wind", "Thrust", "Magnets", "Gravity"],
+        "correctIndex": 1
+      }
+    ]
+  },
+  {
+    "id": "q2",
+    "videoId": "v2",
+    "title": "Space Station Quiz",
+    "pointsReward": 40,
+    "questions": [
+      {
+        "id": "q2-1",
+        "question": "Where do astronauts live in space?",
+        "options": ["Hotels", "Space Station", "Moon Base", "Mars City"],
+        "correctIndex": 1
+      }
+    ]
+  }
+]
